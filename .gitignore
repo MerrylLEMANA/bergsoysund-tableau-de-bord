@@ -1,0 +1,21 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données brutes trop lourdes pour GitHub (8,2 Go) et caches
+*.h5
+donnees/bergsoysund/
+donnees/meteo_maree/
+sorties/cache_extraction/
+sorties/test_pandas3/
+
+# Secrets éventuels
+.env
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
